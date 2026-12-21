@@ -1,0 +1,185 @@
+{
+  "theme": {
+    "default_mode": "dark",
+    "rationale": "High-density AI recruitment platform requiring high contrast data visualization, modern glow accents, and command-center precision aesthetics."
+  },
+  "typography": {
+    "headline_family": "Plus Jakarta Sans Variable",
+    "body_family": "Geist Variable",
+    "mono_family": "JetBrains Mono Variable",
+    "font_imports": [
+      "@import \"@fontsource-variable/plus-jakarta-sans\";",
+      "@import \"@fontsource-variable/geist\";",
+      "@import \"@fontsource-variable/jetbrains-mono\";"
+    ],
+    "scale_px": {
+      "display": 60,
+      "h1": 48,
+      "h2": 36,
+      "h3": 24,
+      "body": 16,
+      "caption": 14
+    },
+    "rules": {
+      "headings": "font-heading font-bold tracking-tight text-white",
+      "overline": "text-xs font-mono uppercase tracking-[0.2em] text-emerald-400",
+      "body": "font-sans text-base leading-relaxed text-zinc-300",
+      "score_display": "font-mono font-black text-4xl tracking-tighter"
+    }
+  },
+  "colors": {
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#090A0F",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#94A3B8",
+        "roles": {
+          "link": "#38BDF8",
+          "error": "#F87171",
+          "success": "#34D399",
+          "warning": "#FBBF24"
+        }
+      },
+      {
+        "name": "panel",
+        "kind": "solid",
+        "bg": "#111420",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#A1A1AA",
+        "roles": {
+          "border": "#23283B",
+          "highlight": "#10B981"
+        }
+      },
+      {
+        "name": "card_elevated",
+        "kind": "solid",
+        "bg": "#181D2E",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#94A3B8"
+      },
+      {
+        "name": "glass_header",
+        "kind": "glass",
+        "contrast_against": "#0B0E17",
+        "guarantee": "backdrop-blur-xl bg-[#090A0F]/80 border-b border-white/10",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#94A3B8"
+      },
+      {
+        "name": "badge_shortlist",
+        "kind": "solid",
+        "bg": "#064E3B",
+        "on_bg": "#34D399",
+        "on_bg_muted": "#6EE7B7"
+      },
+      {
+        "name": "badge_maybe",
+        "kind": "solid",
+        "bg": "#78350F",
+        "on_bg": "#FBBF24",
+        "on_bg_muted": "#FDE68A"
+      },
+      {
+        "name": "badge_reject",
+        "kind": "solid",
+        "bg": "#7F1D1D",
+        "on_bg": "#F87171",
+        "on_bg_muted": "#FECACA"
+      },
+      {
+        "name": "hero_banner",
+        "kind": "image",
+        "contrast_against": "#080B12",
+        "guarantee": "scrim: linear-gradient(to right, rgba(9,10,15,0.95), rgba(9,10,15,0.75), rgba(9,10,15,0.4))",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#CBD5E1"
+      }
+    ],
+    "accent": "#10B981",
+    "on_accent": "#022C22",
+    "secondary_accent": "#6366F1",
+    "on_secondary_accent": "#FFFFFF"
+  },
+  "entry_surfaces": {
+    "/": "split hero — value proposition and live interactive AI match simulation badge on left, seeded candidate ranked leaderboard preview on right with floating micro-score cards",
+    "/login": "branded split login — positioning panel with metric highlights left, Clerk/custom sign-in widget in dark frosted card right",
+    "/register": "branded split register — recruitment workflow teaser left, Clerk/custom sign-up form in dark frosted card right",
+    "/dashboard": "command center — metric cards row, jobs list with candidate badges and instant create job CTA",
+    "/jobs/:id": "dense intelligence workbench — job summary banner, multi-resume upload & text dropzone, real-time AI evaluation status feed, sorted candidate leaderboard table with recommendation pills, drawer side-peek"
+  },
+  "grids": {
+    "dashboard_bento": "grid grid-cols-1 md:grid-cols-12 gap-6",
+    "jobs_summary_hero": "col-span-full md:col-span-8 p-6 md:p-8 rounded-2xl bg-[#111420] border border-[#23283B]",
+    "quick_stats_widget": "col-span-full md:col-span-4 p-6 rounded-2xl bg-[#111420] border border-[#23283B]",
+    "leaderboard_layout": "w-full overflow-hidden rounded-xl border border-[#23283B] bg-[#111420]/80 shadow-2xl"
+  },
+  "motion": {
+    "engine": "motion/react",
+    "page_transition": {
+      "initial": { "opacity": 0, "y": 12 },
+      "animate": { "opacity": 1, "y": 0 },
+      "exit": { "opacity": 0, "y": -12 },
+      "transition": { "duration": 0.25, "ease": "easeOut" }
+    },
+    "leaderboard_row": {
+      "layout": true,
+      "transition": { "type": "spring", "stiffness": 300, "damping": 30 }
+    },
+    "score_counter": "animated count-up effect on match percentage with progress ring fill",
+    "analyzing_pulse": "animate-pulse ring-1 ring-emerald-500/50 bg-emerald-500/10"
+  },
+  "accessibility": {
+    "wcag_compliance": "AA (APCA verified contrast > 4.5:1 for body and > 3:1 for display badges)",
+    "prefers_reduced_motion": "Wrap motion animations in useReducedMotion or fall back to instant renders",
+    "data_test_id_protocol": "Every interactive CTA, filter, upload zone, row trigger, badge, and drawer close button MUST have semantic data-testid attribute in kebab-case format (e.g. data-testid=\"create-job-button\", data-testid=\"candidate-row-trigger\", data-testid=\"export-csv-button\")"
+  },
+  "media": {
+    "image_urls": [
+      {
+        "category": "hero_background",
+        "description": "Diverse talent acquisition interview panel in high-tech modern office setting",
+        "url": "https://images.pexels.com/photos/5439371/pexels-photo-5439371.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "category": "landing_team_showcase",
+        "description": "Talent team reviewing intelligence metrics",
+        "url": "https://images.unsplash.com/photo-1758518731706-be5d5230e5a5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBwcm9mZXNzaW9uYWwlMjB0ZWFtJTIwbWVldGluZyUyMGhpcmluZyUyMGludGVydmlld3xlbnwwfHx8fDE3OTc0NDM3NjZ8MA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "category": "trusted_sponsor_logos",
+        "description": "Tech ecosystem partner logo symbol for social proof",
+        "url": "https://images.unsplash.com/photo-1654277041218-84424c78f0ae?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwxfHx0ZWNoJTIwY29tcGFueSUyMGxvZ28lMjBtaW5pbWFsJTIwbW9ub2Nocm9tZXxlbnwwfHx8fDE3OTc0NDM3NjV8MA&ixlib=rb-4.1.0&q=85"
+      }
+    ]
+  },
+  "component_paths": {
+    "app_shell": "frontend/src/App.tsx",
+    "theme_css": "frontend/src/index.css",
+    "landing_page": "frontend/src/pages/Landing.tsx",
+    "dashboard_page": "frontend/src/pages/Dashboard.tsx",
+    "job_detail_page": "frontend/src/pages/JobDetail.tsx",
+    "create_job_modal": "frontend/src/components/jobs/CreateJobDialog.tsx",
+    "candidate_drawer": "frontend/src/components/candidates/CandidateDetailDrawer.tsx",
+    "upload_zone": "frontend/src/components/candidates/ResumeUploadZone.tsx",
+    "leaderboard_table": "frontend/src/components/candidates/CandidateLeaderboard.tsx"
+  },
+  "instructions_to_main_agent": [
+    "1. Replace default font imports in `frontend/src/index.css` with `@import \"@fontsource-variable/plus-jakarta-sans\";` and `@import \"@fontsource-variable/geist\";` and `@import \"@fontsource-variable/jetbrains-mono\";`. Set `--font-heading: 'Plus Jakarta Sans Variable', sans-serif;` and `--font-sans: 'Geist Variable', sans-serif;`.",
+    "2. Use Dark Mode by default. Replace opening html tag in `frontend/index.html` with `<html lang=\"en\" class=\"dark\">`.",
+    "3. Build rich interactive Leaderboard with animated ranking changes, filter by status (All, Shortlist, Maybe, Reject), search by candidate name/skill, and sorting by match percentage.",
+    "4. For candidate evaluation detail, use a Slide-Over Sheet/Drawer showing radial match gauge, semantic breakdown (Skills Match, Experience Fit, Domain Relevancy), matched skills in emerald chips, missing skills in rose chips, executive AI summary bullet points, and quick action buttons (Shortlist, Maybe, Reject, Download/View Resume).",
+    "5. Support multiple PDF/DOCX file uploads with instant progress simulation/real backend parsing and multi-resume paste-text modal.",
+    "6. Include 1-click 'Export to CSV' button generating clean spreadsheet of candidate rankings (Name, Score, Recommendation, Top Skills, Email, Timestamp).",
+    "7. All buttons and inputs must have distinct hover states and `data-testid` attributes."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Never use dark colors as gradients. Use solid textured dark panels with 1px border `border-[#23283B]` and luminous subtle accents.",
+    "Avoid generic centered layouts. Use asymmetrical bento grids and command-center side-by-side workbenches.",
+    "Ensure glassmorphism headers use heavy blur `backdrop-blur-xl bg-[#090A0F]/80` with a 1px border so underlying elements never bleed text unreadably.",
+    "Use pill-shaped status badges with explicit background/text contrast pairs (e.g. emerald on deep green, amber on dark brown, rose on dark crimson).",
+    "Never use AI assistant emojis in icons or copy (🤖, 🧠, etc.). Use clean Lucide icons (Sparkles, BrainCircuit, Target, CheckCircle2, AlertCircle, FileText, ArrowUpRight, UploadCloud)."
+  ]
+}
